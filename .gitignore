@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+.env
+.venv/
+venv/
+
+# Personal notes / exports
+cmds.txt
+py cmd in notebook.txt
+eda.pdf
