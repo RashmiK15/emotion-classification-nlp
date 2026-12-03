@@ -47,8 +47,8 @@ Model performance was evaluated using:
 ```text
 emotion-classification-nlp/
 ├── notebooks/
-│   ├── eda.ipynb
+│   ├── 01_eda.ipynb
 │   ├── 02_tfidf_baseline.ipynb
-│   └── distilbert.ipynb
+│   └── 03_distilbert.ipynb
 └── README.md
 ```
